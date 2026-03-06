@@ -1,0 +1,2 @@
+# Generate logs with:
+#   python -m parser.generate_logs --out data/regression_logs.txt --runs 200
